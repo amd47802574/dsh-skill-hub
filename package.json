@@ -1,5 +1,5 @@
 {
-  "name": "dsh-skill-hub",
+  "name": "@amd47802574/dsh-skill-hub",
   "version": "1.6.0",
   "description": "Manage and discover agent skills: a sidebar hub that browses, searches, imports (folder or GitHub), inspects, deletes into a recycle bin and restores every skill registered in DeepSeek Harness",
   "license": "MIT",
