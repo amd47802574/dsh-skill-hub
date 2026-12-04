@@ -1,4 +1,4 @@
 - insert:
     - id: skill-hub
-      name: dsh-skill-hub
+      name: '@amd47802574/dsh-skill-hub'
       config: {}
