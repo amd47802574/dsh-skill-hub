@@ -109,7 +109,7 @@ git clone https://github.com/amd47802574/dsh-skill-hub.git
 
 ```yaml
 - id: skill-hub
-  name: dsh-skill-hub
+  name: '@amd47802574/dsh-skill-hub'
   config:
     showAllSources: true          # 显示全部来源（含其他 agent 生态与内置技能）
     extraSources:                 # 或只加回指定来源

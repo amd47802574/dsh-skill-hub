@@ -109,7 +109,7 @@ Add fields to the plugin row's `config` in the profile patch to adjust the list:
 
 ```yaml
 - id: skill-hub
-  name: dsh-skill-hub
+  name: '@amd47802574/dsh-skill-hub'
   config:
     showAllSources: true          # show every source, including other agent ecologies / 显示全部来源
     extraSources:                 # or opt specific sources back in / 或加回指定来源
