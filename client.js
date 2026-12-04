@@ -7,7 +7,7 @@
 // selected skill. Data comes from the host half's authenticated routes via a
 // same-origin fetch. Everything is required by name; no build step.
 window.__ModuleLoader__.load({
-  id: 'dsh-skill-hub',
+  id: '@amd47802574/dsh-skill-hub',
   factory: (require) => {
     var module = { exports: {} }
     var exports = module.exports
